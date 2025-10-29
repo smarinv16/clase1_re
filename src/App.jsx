@@ -4,6 +4,7 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import Saludo from './Components/saludo'
 import ImputText from './Components/inputText'  
+import Tarjeta from './Components/tarjeta'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -24,6 +25,7 @@ function App() {
         </button>
         <Saludo nombre ="Santiago"  />
         <ImputText value="Texto de ejemplo" label= "Objeto 1"/>
+        <Tarjeta titulo="Mi tarjeta" descripcion = "mi primera tarjeta"/>
         <p>
           Edit <code>src/App.jsx</code> and save to test HMR
         </p>
